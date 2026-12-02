@@ -1,6 +1,6 @@
 /* ff_test - verifies NOR semantics of /dev/spinor0.
  * Prints machine-readable lines (FFTEST|FFBYTES|FFMETRIC|FFGEOM|FFRESULT)
- * that the Kaggle notebook parses into tables and charts. */
+ * that the tutorial notebook parses into tables and charts. */
 #include <stdio.h>
 #include <stdint.h>
 #include <string.h>
