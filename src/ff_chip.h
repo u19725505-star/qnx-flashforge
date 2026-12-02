@@ -52,12 +52,24 @@ static void ff_sleep_us(uint32_t us)
     nanosleep(&ts, NULL);
 }
 
-static void ff_chip_init(void)
+static void ff_chip_mutex_init(int inherit)
 {
     pthread_mutexattr_t a;
     pthread_mutexattr_init(&a);
-    pthread_mutexattr_setprotocol(&a, PTHREAD_PRIO_INHERIT);
+    pthread_mutexattr_setprotocol(&a, inherit ? PTHREAD_PRIO_INHERIT : PTHREAD_PRIO_NONE);
     pthread_mutex_init(&g_lock, &a);
+}
+
+/* Switch the chip lock between priority inheritance and a plain lock. Only call this while the chip is idle. */
+static void ff_chip_set_lock_protocol(int inherit)
+{
+    pthread_mutex_destroy(&g_lock);
+    ff_chip_mutex_init(inherit);
+}
+
+static void ff_chip_init(void)
+{
+    ff_chip_mutex_init(1);
     ff_core_reset(&g_core);
     memset(&g_timing, 0, sizeof(g_timing));
     g_timing.erase_us = 45000u;

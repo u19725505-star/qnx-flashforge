@@ -188,6 +188,12 @@ static int io_devctl(resmgr_context_t *ctp, io_devctl_t *msg, iofunc_ocb_t *ocb)
         ff_chip_unlock();
         return reply_none(ctp, msg);
     }
+    case FF_DCMD_LOCKMODE: {
+        ff_lockmode_t lm;
+        memcpy(&lm, data, sizeof(lm));
+        ff_chip_set_lock_protocol((int)lm.inherit);
+        return reply_none(ctp, msg);
+    }
     case FF_DCMD_TIMING: {
         ff_timing_t t;
         memcpy(&t, data, sizeof(t));
