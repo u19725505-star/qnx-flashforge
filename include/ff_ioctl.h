@@ -41,6 +41,9 @@ typedef struct { uint32_t limit; } ff_wear_t;
 #define FF_TIMING_SUSPEND  2u
 typedef struct { uint32_t mode; uint32_t erase_us; uint32_t slice_us; uint32_t reserved; } ff_timing_t;
 
+/* inherit = 1: the chip lock raises the priority of whoever holds it to that of the highest waiter. */
+typedef struct { uint32_t inherit; uint32_t reserved; } ff_lockmode_t;
+
 typedef struct {
     uint64_t op_count;
     uint64_t reads;
@@ -70,5 +73,6 @@ typedef struct {
 #define FF_DCMD_FLIP_BIT      __DIOT(_DCMD_MISC, 0x108, ff_flip_t)
 #define FF_DCMD_WEAR_LIMIT    __DIOT(_DCMD_MISC, 0x109, ff_wear_t)
 #define FF_DCMD_TIMING        __DIOT(_DCMD_MISC, 0x10A, ff_timing_t)
+#define FF_DCMD_LOCKMODE      __DIOT(_DCMD_MISC, 0x10B, ff_lockmode_t)
 
 #endif
