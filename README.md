@@ -259,32 +259,6 @@ The detailed checklist is in [docs/BUILD_AND_TEST.md](docs/BUILD_AND_TEST.md).
 - [Open the Jupyter notebook source](FlashForge_QNX_Tutorial.ipynb)
 - [Browse the experiment figures](docs/figures/)
 
-## 🏆 QNX Global Hackathon — judge alignment
-
-FlashForge is presented as a QNX 8.0 embedded-systems engineering lab. The following maps the project to the published evaluation dimensions; it is an explanation of design intent, not a prediction of judging results.
-
-| Published judging dimension | What the judges can inspect |
-|---|---|
-| **Technological Implementation** | QNX resource-manager integration, `devctl` interface, `qcc` build script, portable NOR core, seeded fault engine, experiment programs |
-| **Design** | Animated/narrated walkthrough, chapter navigation, visual evidence, notebook, build guide, and architecture documentation |
-| **Potential Impact** | Repeatable testing of interrupted writes and recovery logic relevant to embedded systems that persist critical state |
-| **Innovation & AI Creativity** | A controllable failure laboratory that turns difficult power-loss edge cases into replayable experiments and comparative recovery tests |
-
-**Category fit to consider:** Developer Tooling & Host Tools is a defensible fit if the submission is framed as a QNX-targeted testing and learning tool. The Low-level Software category specifically describes driver/BSP components built with the QNX DDK; this repository does not currently document DDK use, so do not claim that qualification without adding and validating it.
-
-The official rules require a public repository, an open-source license, clear QNX 8.0 evidence, build/run instructions naming the version, target and toolchain, and a public YouTube demo under three minutes. Judges may evaluate the text, images, and video without running the project. See the [official rules and judging criteria](https://qnx.devpost.com/rules).
-
-### Submission-readiness checklist
-
-- [x] Public source repository and MIT license file are present.
-- [x] QNX-specific source, interfaces, and `qcc` build script are identified.
-- [x] Build and test guide identifies QNX SDP 8.0 and the compiler target.
-- [x] Interactive walkthrough and tutorial are linked.
-- [ ] Confirm GitHub Pages is successfully deployed.
-- [ ] Rebuild and run on the exact QNX 8.0 target/QEMU named in the submission; retain logs.
-- [ ] Record and publish a YouTube demonstration under three minutes showing the project running on its target.
-- [ ] Add the final public video URL to the Devpost submission.
-- [ ] Confirm the repository's GitHub About section displays the MIT license and project description.
 
 ## Repository map
 
