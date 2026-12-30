@@ -1,21 +1,11 @@
 <div align="center">
 
-<img src="docs/flashforge-header.svg" alt="FlashForge — QNX 8.0 power-loss laboratory" width="100%">
 
 # ⚡ FlashForge
 
 ### A fault-injectable virtual NOR flash laboratory for QNX 8.0
 
 **Cut the power. Replay the failure. Prove the recovery.**
-
-[🚀 Launch the Interactive Walkthrough](https://u19725505-star.github.io/qnx-flashforge/) · [📖 Technical Tutorial](https://u19725505-star.github.io/qnx-flashforge/figures/tutorial.html) · [🧭 Architecture](docs/ARCHITECTURE.md) · [🛠 Build & Test](docs/BUILD_AND_TEST.md)
-
-[![QNX 8.0](https://img.shields.io/badge/Platform-QNX%208.0-00b8d9?style=for-the-badge)](https://qnx.software/en/developers/get-started/qnx-everywhere)
-[![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c)](https://en.cppreference.com/w/c)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![QNX Global Hackathon](https://img.shields.io/badge/QNX-Global%20Hackathon%202026-6d5dfc?style=for-the-badge)](https://qnx.devpost.com/)
-
-</div>
 
 ---
 
@@ -129,13 +119,6 @@ The walkthrough presents a three-way comparison of record-store recovery strateg
 
 The walkthrough reports a campaign of **1,155 power-cut scenarios** (385 per strategy), with the careful skip-on-damage design surviving all 385 modeled cases. The results are project-reported model results; reproduce them using the campaign executable and inspect its output before generalizing them to other storage designs or physical devices.
 
-<div align="center">
-
-<img src="docs/figures/campaign_map.png" alt="FlashForge power-cut campaign outcome map" width="88%">
-<br>
-<sub>Campaign outcomes presented in the project walkthrough.</sub>
-
-</div>
 
 ## 🧠 Why QNX 8.0?
 
@@ -233,32 +216,6 @@ Before publishing a reproducibility claim, record:
 The detailed checklist is in [docs/BUILD_AND_TEST.md](docs/BUILD_AND_TEST.md).
 
 > **Safety:** Do not connect this experimental resource manager to production storage or rely on it to protect user data. Model tests do not certify a filesystem, bootloader, controller, power-fail circuit, or physical flash component.
-
-## 🧪 Visual evidence and learning material
-
-<div align="center">
-
-<a href="https://u19725505-star.github.io/qnx-flashforge/figures/tutorial.html">
-  <img src="docs/figures/realtime_latency.png" alt="Read latency comparison during erase" width="48%">
-</a>
-<a href="https://u19725505-star.github.io/qnx-flashforge/figures/tutorial.html">
-  <img src="docs/figures/torn_write_anatomy.png" alt="Anatomy of a torn write" width="48%">
-</a>
-
-<a href="https://u19725505-star.github.io/qnx-flashforge/figures/tutorial.html">
-  <img src="docs/figures/tests.png" alt="FlashForge test evidence" width="48%">
-</a>
-<a href="https://u19725505-star.github.io/qnx-flashforge/figures/tutorial.html">
-  <img src="docs/figures/campaign_totals.png" alt="FlashForge campaign totals" width="48%">
-</a>
-
-</div>
-
-- [Open the animated, narrated walkthrough](https://u19725505-star.github.io/qnx-flashforge/)
-- [Read the rendered technical tutorial](https://u19725505-star.github.io/qnx-flashforge/figures/tutorial.html)
-- [Open the Jupyter notebook source](FlashForge_QNX_Tutorial.ipynb)
-- [Browse the experiment figures](docs/figures/)
-
 
 ## Repository map
 
