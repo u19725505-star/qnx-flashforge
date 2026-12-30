@@ -9,6 +9,8 @@
 
 ---
 
+</div>
+
 ## The idea in 30 seconds
 
 A power failure during a flash write can leave a record partially programmed. A checksum alone does not necessarily make recovery safe: if software reuses a slot that was only partly written, the next write can compound the damage.
