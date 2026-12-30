@@ -7,6 +7,14 @@
 
 **Cut the power. Replay the failure. Prove the recovery.**
 
+<p align="center">
+  <a href="https://github.com/u19725505-star/qnx-flashforge"><img src="https://img.shields.io/badge/GitHub-Source%20Repository-181717?style=for-the-badge&logo=github" alt="GitHub source repository"></a>
+  <a href="https://u19725505-star.github.io/qnx-flashforge/"><img src="https://img.shields.io/badge/Launch-Interactive%20Walkthrough-16A085?style=for-the-badge&logo=githubpages&logoColor=white" alt="Launch interactive walkthrough"></a>
+  <a href="https://u19725505-star.github.io/qnx-flashforge/figures/tutorial.html"><img src="https://img.shields.io/badge/Read-Technical%20Tutorial-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Read technical tutorial"></a>
+  <a href="https://github.com/u19725505-star/qnx-flashforge/blob/main/docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/View-System%20Architecture-6D28D9?style=for-the-badge" alt="View system architecture"></a>
+  <a href="https://github.com/u19725505-star/qnx-flashforge/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-2E7D32?style=for-the-badge" alt="MIT License"></a>
+</p>
+
 ---
 
 </div>
